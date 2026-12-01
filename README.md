@@ -8,7 +8,7 @@ https://github.com/Jaiwooyu/designcraft
 
 [설치 및 실행](#설치-및-실행-방법) · [첫 지면 만들기](#첫-지면-만들기) · [팀 소개](#팀-소개)
 
-## 프로젝트 개요
+## 1. 프로젝트 개요
 
 ### 풀고자 하는 사회 문제
 
@@ -37,7 +37,7 @@ https://github.com/Jaiwooyu/designcraft
 - 인쇄 지면에 사용한 기사와 사진을 웹 게시용으로 다시 정리하는 부담을 줄입니다.
 
 
-## 설치 및 실행 방법
+## 2. 설치 및 실행 방법
 
 ### Docker로 실행
 
@@ -88,7 +88,7 @@ npm --prefix frontend run dev
 
 옥천신문 NAS를 사용하려면 HTTPS 배포 서버에서 작업자 접근 설정을 적용합니다. 작업자는 편집실에 로그인한 뒤 **원고 보관함 → 직접 입력 → 옥천신문 NAS에서 사진 가져오기**에서 사용 권한이 있는 NAS 계정으로 연결합니다. 서버 설정과 외부 폰트 연결 방법은 [배포 안내](https://github.com/Jaiwooyu/designcraft/blob/main/deploy/README.md)를 참고하세요.
 
-## 연관 자료
+## 3. 연관 자료
 
 - [풀싹 프로젝트 소스](https://github.com/Jaiwooyu/designcraft)
 - [웹 편집실 개발 안내](https://github.com/Jaiwooyu/designcraft/blob/main/WEB.md) · [백엔드 API 안내](https://github.com/Jaiwooyu/designcraft/blob/main/backend/README.md)
@@ -97,9 +97,7 @@ npm --prefix frontend run dev
 - [테크포임팩트 캠퍼스 소개](https://www.kakaocorp.com/page/detail/10747)
 - 최종 발표 자료 — 준비 중
 
-## 팀 소개
-
-테크포임팩트 **풀싹** 팀은 옥천신문 편집국과 함께 지역신문 조판 업무를 지원하는 도구를 개발했습니다.
+## 4. KAIST 풀싹 팀 소개
 
 | 팀원 | 역할 | 이메일 |
 | --- | --- | --- |
